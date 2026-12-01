@@ -1,0 +1,20 @@
+{
+  "name": "dynaconf",
+  "package": "dynaconf",
+  "version": "1.0.0",
+  "title": "مكتبة dynaconf — إدارة الإعدادات للغة APL",
+  "description": "إدارة الإعدادات. كلمات عربية للغة APL تلف حزمة dynaconf.",
+  "entry": "dynaconf_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dynaconf"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dynaconf"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dynaconf"
+}
